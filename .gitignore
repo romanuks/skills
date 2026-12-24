@@ -1,0 +1,14 @@
+# Editors
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+.directory
+
+# Local agent settings
+.claude/settings.local.json
