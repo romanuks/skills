@@ -2,7 +2,7 @@
 
 My personal collection of Agent skills.
 
-Initially based on [Matt Pocock's skills](https://github.com/mattpocock/skills).
+Initially based on [Matt Pocock's skills](https://github.com/mattpocock/skills) and modified to my taste.
 
 ## Structure
 
